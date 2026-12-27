@@ -34,7 +34,7 @@ from aegis_core.fusion.abstention import ConfidenceAbstentionGate
 from aegis_core.timeline.audit_trail import ForensicAuditTrail, EphemeralCaseLedger
 from aegis_core.reporting.bsa_dossier import BSADossierBuilder
 
-app = FastAPI(title="AegisID - Defense Forensic Screener", version=CONFIG.APP_VERSION)
+app = FastAPI(title="InstantID - Defense Forensic Screener", version=CONFIG.APP_VERSION)
 templates = Jinja2Templates(directory="templates")
 
 def mat_to_b64(mat: np.ndarray) -> str:
